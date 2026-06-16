@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+#para1 {
+  text-align: center;
+  color: red;
+}
+</style>
+</head>
+<body>
+
+<p id="para1">Hello World!</p>
+<p>This paragraph is not affected by the style.</p>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+#para1 {
+  text-align: center;
+  color: rgb(105, 3, 83);
+}
+</style>
+</head>
+<body>
+
+<p id="para1">Mob phisycho 100</p>
+<p>una gran obra.</p>
+
+</body>
+</html>
+
